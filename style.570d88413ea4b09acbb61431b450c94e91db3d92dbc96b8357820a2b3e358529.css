@@ -124,6 +124,11 @@ pre code { font-size:.85rem; }
    人が書いた所と見分けられるように（Porkbun の記事、2026-11-07） */
 .content h2.ai ~ :not(h2,h3,h4) { color:#5d5f62; filter:saturate(.3); }
 .content h2.ai ~ h2:not(.ai) ~ * { color:inherit; filter:none; }
+/* 人の節をはさんで、また {.ai} の節が来るとき（AI → 人 → AI → 人 …）。後ろの規則ほど詳しいので勝つ。3 回目の AI の節まで効く（2026-12-03） */
+.content h2.ai ~ h2:not(.ai) ~ h2.ai ~ :not(h2,h3,h4) { color:#5d5f62; filter:saturate(.3); }
+.content h2.ai ~ h2:not(.ai) ~ h2.ai ~ h2:not(.ai) ~ * { color:inherit; filter:none; }
+.content h2.ai ~ h2:not(.ai) ~ h2.ai ~ h2:not(.ai) ~ h2.ai ~ :not(h2,h3,h4) { color:#5d5f62; filter:saturate(.3); }
+.content h2.ai ~ h2:not(.ai) ~ h2.ai ~ h2:not(.ai) ~ h2.ai ~ h2:not(.ai) ~ * { color:inherit; filter:none; }
 /* 文の途中の AI が書いた字: 原稿で ==…== と囲む（hugo.toml の extras.mark）。蛍光ペンの色は付けず、{.ai} の節と同じ灰色寄りの字にする（2026-11-26） */
 .content mark { background:none; color:#5d5f62; }
 
