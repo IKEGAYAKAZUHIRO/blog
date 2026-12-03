@@ -8,6 +8,7 @@
 
 \* Documentation:  [https://blog.ikegaya.tokyo/about/](https://blog.ikegaya.tokyo/about/)
 \* Works:          [https://works.ikegaya.tokyo/](https://works.ikegaya.tokyo/)
+\* Dashboard:      [https://www.ikegaya.tokyo/rss-dashboard/](https://www.ikegaya.tokyo/rss-dashboard/)
 \* Contact:        [https://x.com/ikegayakazuhiro](https://x.com/ikegayakazuhiro)
 
 建築界隈でライター稼業を営む[池谷和浩（いけがや・かずひろ）](https://blog.ikegaya.tokyo/about/)の雑記です。
